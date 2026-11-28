@@ -266,8 +266,8 @@ having libintl is recommended for locale support, but if it isn't present, Furna
 type the following on a terminal/console: (make sure Git is installed)
 
 ```
-git clone --recursive https://github.com/tildearrow/furnace.git
-cd furnace
+git clone --recursive https://github.com/heckett-coder/furnace-h.git
+cd furnace-h
 ```
 
 (the `--recursive` parameter ensures submodules are fetched as well)
